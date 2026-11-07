@@ -74,7 +74,7 @@ config:
 ---
 graph LR;
   subgraph States
-  direction RL;
+  direction LR;
 
     subgraph Unique
     direction LR;
