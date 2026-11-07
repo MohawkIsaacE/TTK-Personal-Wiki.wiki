@@ -72,7 +72,7 @@ graph TD;
 config:
   theme: redux-dark-color
 ---
-graph TD;
+graph LR;
   subgraph States
   direction RL;
 
