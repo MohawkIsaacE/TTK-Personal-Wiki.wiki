@@ -1,0 +1,2 @@
+# Design Decisions
+The enemies I created for Time To Kill were meant to combat the player's different decisions they can make. If they want to stay back and pick off the enemies at range, then there is a sniper to fight back. If they want to stealth and take out the enemies before being seen, then there is a pursuer to chase spottings and noises. If they want to run around guns-ablaze, then there is a surprising enemy that will attack them from around the corner that they didn't check.
