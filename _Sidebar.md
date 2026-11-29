@@ -1,7 +1,5 @@
-1. Home Page
+1. [Home Page](Home)
 1. Designing the Enemies
-    1. Common Ideas
-    1. Distinct Decisions
-1. Developing the Enemies
-    1. Base Script
-    1. Unique Behaviours
+    1. [Common Ideas](Common-Ideas)
+    1. [Design Decisions](Design-Decisions)
+    1. [State Charts](State-Charts)
