@@ -9,8 +9,10 @@ Sniper enemy is blue, player is grey. See how the sniper locks on to the player,
 
 ## Shotgun Enemy
 
+Shotgun enemy is yellow, player is grey. See how the shotgun enemy takes a moment to be surprised by the player entering its view, then it starts sprinting at the player while shooting. After the player retreats behind a wall, the shotgun enemy forgets about them and returns to its spawn location.
 ![ShotgunGif](gifs/shotgunEnemy.gif)
 
 ## Pistol Enemy
 
+Pistol enemy is purple, sniper enemy is blue, player is grey. See how the pistol enemy reacts when another enemy, in this case the sniper, sees the player. The pistol enemy starts moving to the location the sniper sees the player at, and then attacks the player when they are in view.
 ![PistolGif](gifs/pistolEnemy.gif)
