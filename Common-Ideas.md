@@ -1,3 +1,7 @@
+# Brainstorming
+
+When designing the enemies for Time To Kill, I found it helpful to brainstorm a bunch of ideas for different ranges that a player might interact with an enemy. These enemy artificial intelligence (AI) designs also relate to the weapons our team planned for the player to use. Getting a bunch of ideas written down and presenting them to teammates to gather feedback helped immensely. Once we had some ideas finalized, I organized them into a chart so we could build off the ideas. The biggest reason for this chart was finding common things between the enemies. Knowing what is going to be reused allows for less time spent rewriting code when actually creating the enemy scripts.
+
 # Enemy Table
 
 | Enemy | Description | States | Behaviour | Transitions |
